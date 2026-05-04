@@ -1,0 +1,14 @@
+[Unit]
+Description=Network Monitor
+After=network.target
+
+[Service]
+Type=simple
+User=root
+WorkingDirectory=/home/nihad/enterprise_monitor
+ExecStart=/home/nihad/enterprise_monitor/venv/bin/python /home/nihad/enterprise_monitor/network_monitor_flask.py
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target
