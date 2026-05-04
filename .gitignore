@@ -1,0 +1,6 @@
+venv/
+__pycache__/
+*.pyc
+device_names.json
+*.log
+*.pid
